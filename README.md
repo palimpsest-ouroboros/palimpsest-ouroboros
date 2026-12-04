@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="TENTENIT-UHESET-KHAK-ABU" width="100%">
+    <img src="banner-dark.svg" alt="tabula rasa" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 124 | a5f8ed5 | 13 | 1 |
 | 125 | 8caa7f8 | 13 | 1 |
 | 126 | cb7ad25 | 13 | 1 |
 | 127 | 38794df | 13 | 1 |
@@ -52,6 +51,7 @@
 | 133 | 0c07c5e | 13 | 1 |
 | 134 | 72c089b | 13 | 1 |
 | 135 | 249e8e1 | 13 | 1 |
+| 136 | b6c3843 | 13 | 1 |
 
 <!-- strata:end -->
 
