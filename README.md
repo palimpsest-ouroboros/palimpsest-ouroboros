@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="palimpsest-ouroboros" width="100%">
+    <img src="banner-dark.svg" alt="USHEM-HAT-KHEFTIU-NU-RA" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 126 | cb7ad25 | 13 | 1 |
 | 127 | 38794df | 13 | 1 |
 | 128 | b8fdb5d | 13 | 1 |
 | 129 | fe2c12a | 13 | 1 |
@@ -52,6 +51,7 @@
 | 135 | 249e8e1 | 13 | 1 |
 | 136 | b6c3843 | 13 | 1 |
 | 137 | ebc801e | 13 | 1 |
+| 138 | 734c99e | 13 | 1 |
 
 <!-- strata:end -->
 
