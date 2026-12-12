@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="KHEFTES-HAU-HESQET-[NEHA]-HRA" width="100%">
+    <img src="banner-dark.svg" alt="NEBT-USHA" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 133 | 0c07c5e | 13 | 1 |
 | 134 | 72c089b | 13 | 1 |
 | 135 | 249e8e1 | 13 | 1 |
 | 136 | b6c3843 | 13 | 1 |
@@ -52,6 +51,7 @@
 | 142 | b01798e | 13 | 1 |
 | 143 | eb301a2 | 13 | 1 |
 | 144 | 56bde23 | 13 | 1 |
+| 145 | 6656015 | 13 | 1 |
 
 <!-- strata:end -->
 
