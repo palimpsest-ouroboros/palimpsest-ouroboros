@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="TUATET-MAKETET-EN-NEB-S" width="100%">
+    <img src="banner-dark.svg" alt="TENTENIT-UHESET-KHAK-ABU" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 135 | 249e8e1 | 13 | 1 |
 | 136 | b6c3843 | 13 | 1 |
 | 137 | ebc801e | 13 | 1 |
 | 138 | 734c99e | 13 | 1 |
@@ -52,6 +51,7 @@
 | 144 | 56bde23 | 13 | 1 |
 | 145 | 6656015 | 13 | 1 |
 | 146 | 3532b89 | 13 | 1 |
+| 147 | 0d57a0f | 13 | 1 |
 
 <!-- strata:end -->
 

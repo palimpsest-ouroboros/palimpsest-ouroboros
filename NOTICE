@@ -127,8 +127,8 @@ work's identity. Reduced to one digest:
 <!-- attestation:start -->
 
 ```
-sha256  4ed9929bb8a7df670ab206d931c1d78ce54550caa5b58ba62dfd00f182227183
-rows    148
+sha256  b90c7bf848c8bd482d9a06059e9f2d67dd7f0fc8920d8e76ca57a70bc6fd01b3
+rows    149
 ```
 
 Recompute it with `node --experimental-strip-types tools/attest.ts`.
