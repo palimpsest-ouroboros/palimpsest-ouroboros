@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="USHEM-HAT-KHEFTIU-NU-RA" width="100%">
+    <img src="banner-dark.svg" alt="SESHET-MAKET-NEB-S" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 139 | 299bc04 | 13 | 1 |
 | 140 | 781519c | 13 | 1 |
 | 141 | 6db9acd | 13 | 1 |
 | 142 | b01798e | 13 | 1 |
@@ -52,6 +51,7 @@
 | 148 | d01edca | 13 | 1 |
 | 149 | ac77771 | 13 | 1 |
 | 150 | 25e2282 | 13 | 1 |
+| 151 | bc0cfbf | 13 | 1 |
 
 <!-- strata:end -->
 
