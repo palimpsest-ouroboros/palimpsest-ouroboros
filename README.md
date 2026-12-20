@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="MESPERIT-AR-AT-MAATU" width="100%">
+    <img src="banner-dark.svg" alt="KHEFTES-HAU-HESQET-[NEHA]-HRA" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 144 | 56bde23 | 13 | 1 |
 | 145 | 6656015 | 13 | 1 |
 | 146 | 3532b89 | 13 | 1 |
 | 147 | 0d57a0f | 13 | 1 |
@@ -52,6 +51,7 @@
 | 153 | 19eca4a | 13 | 1 |
 | 154 | cbb8e11 | 13 | 1 |
 | 155 | 5e5f0b6 | 13 | 1 |
+| 156 | d4fa0f9 | 13 | 1 |
 
 <!-- strata:end -->
 
