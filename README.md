@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="NEBT-USHA" width="100%">
+    <img src="banner-dark.svg" alt="TUATET-MAKETET-EN-NEB-S" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 146 | 3532b89 | 13 | 1 |
 | 147 | 0d57a0f | 13 | 1 |
 | 148 | d01edca | 13 | 1 |
 | 149 | ac77771 | 13 | 1 |
@@ -52,6 +51,7 @@
 | 155 | 5e5f0b6 | 13 | 1 |
 | 156 | d4fa0f9 | 13 | 1 |
 | 157 | c5bca86 | 13 | 1 |
+| 158 | d6a99b4 | 13 | 1 |
 
 <!-- strata:end -->
 
