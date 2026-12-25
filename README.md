@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="URT-EM-SEKHEMU-S" width="100%">
+    <img src="banner-dark.svg" alt="MESPERIT-AR-AT-MAATU" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 154 | cbb8e11 | 13 | 1 |
 | 155 | 5e5f0b6 | 13 | 1 |
 | 156 | d4fa0f9 | 13 | 1 |
 | 157 | c5bca86 | 13 | 1 |
@@ -52,6 +51,7 @@
 | 163 | 0abc9ac | 13 | 1 |
 | 164 | 62f1e68 | 13 | 1 |
 | 165 | 0691a06 | 13 | 1 |
+| 166 | 342daf3 | 13 | 1 |
 
 <!-- strata:end -->
 
