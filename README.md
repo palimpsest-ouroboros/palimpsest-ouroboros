@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="tabula rasa" width="100%">
+    <img src="banner-dark.svg" alt="palimpsest-ouroboros" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 161 | 4baede1 | 13 | 1 |
 | 162 | 232c770 | 13 | 1 |
 | 163 | 0abc9ac | 13 | 1 |
 | 164 | 62f1e68 | 13 | 1 |
@@ -52,6 +51,7 @@
 | 170 | 147d781 | 13 | 1 |
 | 171 | c77f12a | 13 | 1 |
 | 172 | e54991b | 13 | 1 |
+| 173 | 73e2fb2 | 13 | 1 |
 
 <!-- strata:end -->
 
