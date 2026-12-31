@@ -3,7 +3,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-    <img src="banner-dark.svg" alt="TENT-BAIU" width="100%">
+    <img src="banner-dark.svg" alt="URT-EM-SEKHEMU-S" width="100%">
   </picture>
 </div>
 
@@ -40,7 +40,6 @@
 
 | generation | sha | layers |  |
 | ---: | --- | ---: | ---: |
-| 165 | 0691a06 | 13 | 1 |
 | 166 | 342daf3 | 13 | 1 |
 | 167 | 288b14b | 13 | 1 |
 | 168 | 55d0d70 | 13 | 1 |
@@ -52,6 +51,7 @@
 | 174 | 5d565c0 | 13 | 1 |
 | 175 | a9e854e | 13 | 1 |
 | 176 | c62cb19 | 13 | 1 |
+| 177 | e762976 | 13 | 1 |
 
 <!-- strata:end -->
 
